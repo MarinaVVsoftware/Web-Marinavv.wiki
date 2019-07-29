@@ -1,0 +1,7 @@
+**** Directivas Nginx
+
+gzip         on;
+gzip_disable "MSIE [1-6]\.(?!.*SV1)";
+gzip_proxied any;
+gzip_types   text/plain text/css application/x-javascript application/javascript text/xml application/xml application/xml+rss text/javascript image/x-icon image/bmp image/svg+xml;
+gzip_vary    on;
